@@ -1,6 +1,5 @@
 # Unraid Community Applications templates
-
-Unraid Docker templates maintained by Zaky.
+Collections of unraid docker templates.
 
 | App | Image | Upstream |
 |---|---|---|
