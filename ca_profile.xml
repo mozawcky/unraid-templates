@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <CommunityApplications>
   <Profile>
-    Community-maintained Unraid templates by Zaky. Currently includes Cliparr (ghcr.io/techsquidtv/cliparr), a self-hosted clip maker for Plex, Jellyfin and local video.
+    Community-maintained Unraid templates by mozawcky. Currently includes Cliparr (ghcr.io/techsquidtv/cliparr), a self-hosted clip maker for Plex, Jellyfin and local video.
 
     These templates wrap upstream images I do not build. For bugs in the application itself, use the upstream project's GitHub issues (linked from each template). For problems with the template (ports, paths, variables), open an issue on this repository.
   </Profile>
