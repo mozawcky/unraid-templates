@@ -14,7 +14,7 @@ Cliparr has no user accounts. Do not expose it publicly without an auth proxy or
   <Category>MediaApp:Video Tools:</Category>
   <WebUI>http://[IP]:[PORT:7171]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/mozawcky/unraid-templates/main/templates/cliparr.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/mozawcky/unraid-templates/main/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/TechSquidTV/Cliparr/main/.github/img/logo.png</Icon>
   <ExtraParams>--user 99:100</ExtraParams>
   <PostArgs/>
   <Requires>A stable APP_KEY (32+ characters) and HTTPS access (Tailscale Serve or a reverse proxy) for the editor to work.</Requires>
