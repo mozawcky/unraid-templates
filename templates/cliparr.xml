@@ -13,8 +13,8 @@ Generate APP_KEY with: openssl rand -hex 32 — keep it stable; changing it requ
 Cliparr has no user accounts. Do not expose it publicly without an auth proxy or VPN in front.</Overview>
   <Category>MediaApp:Video Tools:</Category>
   <WebUI>http://[IP]:[PORT:7171]/</WebUI>
-  <TemplateURL>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/unraid-templates/main/templates/cliparr.xml</TemplateURL>
-  <Icon>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/unraid-templates/main/icon.png</Icon>
+  <TemplateURL>https://raw.githubusercontent.com/mozawcky/unraid-templates/main/templates/cliparr.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/mozawcky/unraid-templates/main/icon.png</Icon>
   <ExtraParams>--user 99:100</ExtraParams>
   <PostArgs/>
   <Requires>A stable APP_KEY (32+ characters) and HTTPS access (Tailscale Serve or a reverse proxy) for the editor to work.</Requires>
