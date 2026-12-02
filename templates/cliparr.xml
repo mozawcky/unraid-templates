@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Cliparr</Name>
+  <Repository>ghcr.io/techsquidtv/cliparr:latest</Repository>
+  <Registry>https://github.com/TechSquidTV/Cliparr/pkgs/container/cliparr</Registry>
+  <Network>bridge</Network>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/TechSquidTV/Cliparr/issues</Support>
+  <Project>https://github.com/TechSquidTV/Cliparr</Project>
+  <Overview>Cliparr is a self-hosted tool for making clips from media on your own server. Connect Plex or Jellyfin (or open a local video) to trim, crop, add or burn in subtitles, and export video, audio or GIFs in the browser.[br][br]
+IMPORTANT: The editor needs a secure context (HTTPS or localhost). Opening it over plain http://[server-ip] will fail with "crypto.randomUUID is not a function". Use Tailscale Serve (enable "Use Tailscale" on this container) or a reverse proxy with HTTPS.[br][br]
+Generate APP_KEY with: openssl rand -hex 32 — keep it stable; changing it requires reconnecting your media servers.[br][br]
+Cliparr has no user accounts. Do not expose it publicly without an auth proxy or VPN in front.</Overview>
+  <Category>MediaApp:Video Tools:</Category>
+  <WebUI>http://[IP]:[PORT:7171]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/unraid-templates/main/templates/cliparr.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/unraid-templates/main/icon.png</Icon>
+  <ExtraParams>--user 99:100</ExtraParams>
+  <PostArgs/>
+  <Requires>A stable APP_KEY (32+ characters) and HTTPS access (Tailscale Serve or a reverse proxy) for the editor to work.</Requires>
+  <Config Name="WebUI Port" Target="7171" Default="7171" Mode="tcp" Description="Cliparr web interface port." Type="Port" Display="always" Required="true" Mask="false">7171</Config>
+  <Config Name="App Data" Target="/data" Default="/mnt/user/appdata/cliparr" Mode="rw" Description="Persistent SQLite database and settings. Keep this across updates." Type="Path" Display="advanced" Required="true" Mask="false">/mnt/user/appdata/cliparr</Config>
+  <Config Name="APP_KEY" Target="APP_KEY" Default="" Mode="" Description="Required. Random secret of at least 32 characters used to encrypt stored media-server credentials. Generate with: openssl rand -hex 32. Do not change after setup." Type="Variable" Display="always" Required="true" Mask="true"/>
+</Container>
